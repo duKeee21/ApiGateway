@@ -35,9 +35,6 @@ spring:
               uri: lb://flow-manager
               predicates:
                 - Path=/api/files/**
-              filters:
-                - TokenRelay=
-
           globalcors:
             cors-configurations:
               '[/**]':
